@@ -1,4 +1,4 @@
-company,website,industry,employees,location,technology,contact_name,job_title,email,icp_score
+company,website,industry,employees,city,state,technology,job_title,email,icp_score
 Northstar Labs,https://northstarlabs.com,Software,120,New York,NY,CRM,VP of Operations,alex@northstarlabs.com,82
 BluePeak Health,https://bluepeakhealth.com,Healthcare,340,Chicago,IL,Salesforce,Revenue Operations Manager,hello@bluepeakhealth.com,91
 Harbor Financial,https://harborfinancial.io,Finance,210,Boston,MA,HubSpot,Director of Finance,contact@harborfinancial.io,41
